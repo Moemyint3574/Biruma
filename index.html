@@ -11,33 +11,85 @@
 <body>
     <header class="header">
         <div class="header__inner">
+
             <h1 class="header__logo">
-                <a href="#"><img src="./images/logo.svg" alt=""></a>
+                <a href="./index.html">
+                    <img src="./images/logo.svg" alt="Biruma">
+                </a>
             </h1>
-            <nav class="gnav">
+
+            <button class="header__hamburger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="gnav" id="gnav">
+
                 <ul class="gnav__list">
-                    <li><a href="#">HOME</a></li>
-                    <li><a href="#">MENU</a></li>
-                    <li><a href="#">NEWS</a></li>
-                    <li><a href="#">INFORMATION</a></li>
+                    <li><a href="./index.html">ホーム</a></li>
+                    <li><a href="#menu">メニュー</a></li>
+                    <li><a href="#news">お知らせ</a></li>
+                    <li><a href="#information">店舗情報</a></li>
                 </ul>
+
+                <div class="gnav__information">
+
+                    <div class="gnav__info-box">
+                        <span class="gnav__info-label">PHONE</span>
+                        <a href="tel:09098986728" class="gnav__info-value">
+                            090-9898-6728
+                        </a>
+                    </div>
+
+                    <div class="gnav__info-box">
+                        <span class="gnav__info-label">OPENING HOURS</span>
+                        <div class="gnav__info-value">
+                            <p>平日ランチ　11:00〜14:00</p>
+                            <p>ディナー　17:00〜23:00</p>
+                            <p>土・日・祝　11:00〜23:00</p>
+                        </div>
+                    </div>
+
+                    <div class="gnav__info-box">
+                        <span class="gnav__info-label">CLOSED</span>
+                        <p class="gnav__info-value">不定休</p>
+                    </div>
+
+                </div>
+
+                <div class="gnav__sns">
+                    <a href="https://www.instagram.com/BIRUMA2024NAGOYA/" target="_blank" rel="noopener noreferrer">
+                        Instagram
+                    </a>
+                    <a href="https://www.facebook.com/people/ビルマ居酒屋/61567853885250/" target="_blank" rel="noopener noreferrer">
+                        Facebook
+                    </a>
+                </div>
+
+                <p class="gnav__message">
+                    名古屋で出会う、
+                    ミャンマーの本場の味。
+                </p>
+
             </nav>
         </div>
     </header>
+
     <main>
         <section class="hero">
             <div class="hero__inner">
                 <div class="hero__image image">
                     <div class="image__animation">
-                        <img src="./images/hero1.JPG" alt="ミャンマー料理">
-                        <img src="./images/hero2.JPG" alt="" aria-hidden="true">
-                        <img src="./images/hero3.JPG" alt="" aria-hidden="true">
-                        <img src="./images/hero4.JPG" alt="" aria-hidden="true">
+                        <img src="./images/hero1.JPG" alt="ミャンマー料理" fetchpriority="high">
+                        <img src="./images/hero2.JPG" alt="" aria-hidden="true" fetchpriority="high">
+                        <img src="./images/hero3.JPG" alt="" aria-hidden="true" fetchpriority="high">
+                        <img src="./images/hero4.JPG" alt="" aria-hidden="true" fetchpriority="high">
                     </div>
                 </div>
                 <div class="hero__content">
                     <h2 class="hero__heading">
-                        名古屋で出会う、<wbr>
+                        名古屋で出会う、<br>
                         ミャンマーの本場の味。
                     </h2>
                     <p class="hero__text">ビルマ居酒屋</p>
@@ -55,47 +107,270 @@
                     お好みに合わせて<wbr>辛さをお選びいただけますので、<wbr>ぜひお気軽にお申し付けください。</p>
                     </div>
                     <div class="intro__image">
-                        <img src="./images/introimage.webp" alt="">
+                        <img class="slide-right" src="./images/introimage.webp" alt="">
                     </div>
                 </div>
                 <div class="introduction__list">
                     <article class="introduction__item card">
-                        <img class="card__img" src="./images/intro1.png" alt="">
+                        <img class="card__pic fade-up" src="./images/intro1.png" alt="" loading="lazy" decoding="async">
                         <dl class="card__body">
                             <dt class=" card__title">
                                 本場の味
                             </dt>
                             <dd class="card__text">ミャンマー伝統
                                 の味を大切にし
-                                た料理</dd>
+                                た<br>料理</dd>
                         </dl>
                     </article>
                     <article class="introduction__item card">
-                        <img class="card__img" src="./images/intro1.png" alt="">
+                        <img class="card__pic fade-up" src="./images/intro1.png" alt="" loading="lazy" decoding="async">
                         <dl class="card__body">
                             <dt class=" card__title">
                                 辛さの調整
                             </dt>
                             <dd class="card__text">お好みにあわせて
-                                辛さを調整でき
+                                辛さを調整でき<br>
                                 ます。</dd>
                         </dl>
                     </article>
                     <article class="introduction__item card">
-                        <img class="card__img" src="./images/intro3.png" alt="">
+                        <img class="card__pic fade-up" src="./images/intro3.png" alt="" loading="lazy" decoding="async">
                         <dl class="card__body">
                             <dt class=" card__title">
                                 安心できる空間
                             </dt>
                             <dd class="card__text">ミャンマー伝統
                                 の味を大切にし
-                                た料理</dd>
+                                た<br>料理</dd>
                         </dl>
                     </article>
                 </div>
             </div>
         </section>
+
+        <section class="signature">
+            <div class="signature__inner">
+                <div class="signature__heading">
+                    <p class="signature__subtitle">Signature Menu</p>
+                    <h2 class="signature__title">定番メニュー</h2>
+                </div>
+                <div class="signature__list">
+                    <article class="signature__item post fade-up">
+                        <img class="post__pic" src="./images/signature01.webp" alt="">
+
+                        <h3 class="post__name">ビリヤニ豚肉</h3>
+                        <div class="post__description">
+                            <p class="post__catch">
+                                ミャンマーの定番！
+                            </p>
+                            <p class="post__text">
+                                スパイス香るご飯と、<br>旨みたっぷりの<br>お肉を楽しめる人気の一皿。
+                            </p>
+                        </div>
+                    </article>
+                    <article class="signature__item post fade-up">
+                        <img class="post__pic" src="./images/signature02.webp" alt="">
+
+                        <h3 class="post__name">豚もつ煮</h3>
+                        <div class="post__description">
+                            <p class="post__catch">
+                                ミャンマーの定番！
+                            </p>
+                            <p class="post__text">
+                                お酒のつまみに最適！
+                            </p>
+                        </div>
+                    </article>
+                    <article class="signature__item post fade-up">
+                        <img class="post__pic" src="./images/signature03.webp" alt="">
+
+                        <h3 class="post__name">サロンご飯</h3>
+                        <div class="post__description">
+                            <p class="post__catch">
+                                お酒がすすむ！
+                            </p>
+                            <p class="post__text">
+                                ミャンマーの人気おつまみ！
+                            </p>
+                        </div>
+                    </article>
+                    <article class="signature__item post fade-up">
+                        <img class="post__pic" src="./images/signature04.webp" alt="">
+
+                        <h3 class="post__name">茶葉サラダ</h3>
+                        <div class="post__description">
+                            <p class="post__catch">
+                                ラペットゥ
+                            </p>
+                            <p class="post__text">
+                                クセになる本場ミャンマー<br>
+                                の代表サラダ！
+                            </p>
+                        </div>
+                    </article>
+                    <article class="signature__item post fade-up">
+                        <img class="post__pic" src="./images/signature05.webp" alt="">
+
+                        <h3 class="post__name">手羽先唐揚げ</h3>
+                        <div class="post__description">
+                            <p class="post__catch">
+                                名古屋名物！
+                            </p>
+                            <p class="post__text">
+                                バリッとした皮とジューシーな<br>
+                                肉のバランスが絶妙な一品。
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="menu">
+            <div class="menu__inner">
+                <div class="menu__heading">
+                    <p class="menu__subtitle"> Menu</p>
+                    <h2 class="menu__title">メニュー</h2>
+                </div>
+                <div class="menu__part">
+                    <div class="menu__pic ">
+                        <img src="./images/home-menu.svg" alt="">
+                    </div>
+                    <div class="menu__content">
+                        <p class="menu__text">本場ミャンマーの伝統料理はもちろん、名古屋ならではの名物料理もご用意しています。
+                            ランチタイムには、お得で満足感のあるランチメニューもお楽しみいただけます。</p>
+                        <a class="btn" href="">メニュー一覧を見る</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="news">
+            <div class="news__inner">
+
+                <div class="news__heading">
+                    <p class="news__subtitle">NEWS</p>
+                    <h2 class="news__title">お知らせ</h2>
+                </div>
+
+                <div class="news__list">
+
+                    <div class="news__item">
+
+                        <div class="news__label">
+                            <span class="news__tag">NEWS</span>
+                        </div>
+
+                        <div class="news__body">
+                            <p class="news__text">
+                                ホームページを公開しました。
+                            </p>
+                        </div>
+                        <!-- <span class="information__arrow">→</span> -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="information">
+            <div class="information__inner">
+                <div class="information__heading">
+                    <p class="information__subtitle">INFORMATION</p>
+                    <h2 class="information__title">店舗情報</h2>
+                </div>
+
+                <div class="information__content">
+
+                    <!-- Left: Store Images -->
+                    <div class="information__visual">
+
+                        <div class="information__image">
+                            <img src="./images/information01.webp" alt="ビルマ居酒屋の店内">
+                        </div>
+
+                        <div class="information__name">
+                            <p class="information__english">Biruma Restaurant</p>
+                            <h3 class="information__shop-name">ビルマ居酒屋</h3>
+                        </div>
+
+                    </div>
+                    <div class="information__info">
+                        <div class="information__image">
+                            <img src="./images/information02.webp" alt="ビルマ居酒屋の店内">
+                        </div>
+                        <dl class="information__list">
+
+                            <div class="information__item">
+                                <dt>住所</dt>
+                                <dd>名古屋市名駅5-20-6 ロータリーオフィス1st1階</dd>
+                            </div>
+
+                            <div class="information__item">
+                                <dt>営業時間</dt>
+                                <dd>
+                                    <p>ランチ：平日11:00〜14:00（L.O.14時）</p>
+                                    <p>ディナー：17:00〜23:00（L.O.22:30時）</p>
+                                    <p>土・日・祝：11:00〜23:00（L.O.22:30時）</p>
+                                </dd>
+                            </div>
+
+                            <div class="information__item">
+                                <dt>定休日</dt>
+                                <dd>不定休</dd>
+                            </div>
+
+                            <div class="information__item">
+                                <dt>電話番号</dt>
+                                <dd>
+                                    <a href="tel:09098986728">090-9898-6728</a>
+                                </dd>
+                            </div>
+
+                            <div class="information__item">
+                                <dt>最寄駅</dt>
+                                <dd>国際センター駅</dd>
+                            </div>
+
+                        </dl>
+
+                        <div class="information__map">
+                            <a href="https://www.google.com/maps/search/?api=1&query=名古屋市名駅5-20-6" target="_blank" rel="noopener noreferrer" class="information__map-link">
+                                Google Map
+                                <span>↗</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
-    <footer></footer>
+    <footer class="footer">
+        <div class="footer__inner">
+            <nav class="footer__nav nav">
+                <ul class="nav__list">
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">MENU</a></li>
+                    <li><a href="#">NEWS</a></li>
+                    <li><a href="#">INFORMATION</a></li>
+                </ul>
+            </nav>
+            <div class="footer__sns">
+                <a href="https://www.instagram.com/BIRUMA2024NAGOYA/" target="_blank" rel="noopener noreferrer" class="footer__sns-link">
+                    <img src="./images/instagram-logo.svg" alt="Instagram" width="30" height="30">
+                    <span>Instagram</span>
+                </a>
+
+                <a href="https://www.facebook.com/people/ビルマ居酒屋/61567853885250/" class="footer__sns-link" target="_blank" rel="noopener noreferrer">
+                    <img src="./images/Facebook_Logo.png" alt="logo" width="30" height="30">
+                    <span>FACEBOOK</span>
+                </a>
+            </div>
+            <div class="footer__logo">
+                <a href="./index.html"><img src="./images/logo.svg" alt="logo" width="300" height="100"></a>
+            </div>
+
+            <p class="footer__copyright">
+                <small>©biruma izakaya. All Rights Reserved.</small>
+            </p>
+        </div>
+    </footer>
 </body>
 </html>
