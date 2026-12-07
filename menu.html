@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biruma</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/destyle.css/destyle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header__inner">
+
+            <h1 class="header__logo">
+                <a href="./index.html">
+                    <img src="./images/logo.svg" alt="Biruma">
+                </a>
+            </h1>
+
+            <button class="header__hamburger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="gnav" id="gnav">
+
+                <ul class="gnav__list">
+                    <li><a href="./index.html">ホーム</a></li>
+                    <li><a href="./index.html#menu">メニュー</a></li>
+                    <li><a href="./index.html#news">お知らせ</a></li>
+                    <li><a href="./index.html#information">店舗情報</a></li>
+                </ul>
+
+                <div class="gnav__information">
+
+                    <div class="gnav__info-box">
+                        <span class="gnav__info-label">PHONE</span>
+                        <a href="tel:09098986728" class="gnav__info-value">
+                            090-9898-6728
+                        </a>
+                    </div>
+
+                    <div class="gnav__info-box">
+                        <span class="gnav__info-label">OPENING HOURS</span>
+                        <div class="gnav__info-value">
+                            <p>平日ランチ　11:00〜14:00</p>
+                            <p>ディナー　17:00〜23:00</p>
+                            <p>土・日・祝　11:00〜23:00</p>
+                        </div>
+                    </div>
+
+                    <div class="gnav__info-box">
+                        <span class="gnav__info-label">CLOSED</span>
+                        <p class="gnav__info-value">不定休</p>
+                    </div>
+
+                </div>
+
+                <div class="gnav__sns">
+                    <a href="https://www.instagram.com/BIRUMA2024NAGOYA/" target="_blank" rel="noopener noreferrer">
+                        Instagram
+                    </a>
+                    <a href="https://www.facebook.com/people/ビルマ居酒屋/61567853885250/" target="_blank" rel="noopener noreferrer">
+                        Facebook
+                    </a>
+                </div>
+
+                <p class="gnav__message">
+                    名古屋で出会う、
+                    ミャンマーの本場の味。
+                </p>
+
+            </nav>
+        </div>
+    </header>
+
+    <!-- Menu Page Main -->
+    <main class="menu-page">
+        <div class="menu-page__inner">
+
+            <!-- Page Heading -->
+            <div class="menu-page__heading">
+                <p class="menu-page__subtitle">Menu</p>
+                <h1 class="menu-page__title">メニュー</h1>
+            </div>
+
+            <!-- Sticky Category Filter Bar -->
+            <div class="menu-filter">
+                <div class="menu-filter__tabs">
+                    <button class="menu-filter__tab is-active" data-category="all">すべて</button>
+                    <button class="menu-filter__tab" data-category="food">ミャンマー飯</button>
+                    <button class="menu-filter__tab" data-category="specialties">ミャンマー逸品</button>
+                    <button class="menu-filter__tab" data-category="salad">ミャンマーサラダ</button>
+                    <button class="menu-filter__tab" data-category="kachin">カチン料理＆デザート</button>
+                    <button class="menu-filter__tab" data-category="izakaya">居酒屋おすすめ</button>
+                    <button class="menu-filter__tab" data-category="nagoya">名古屋名物</button>
+                </div>
+                <button class="menu-filter__rec" id="recToggle">★ おすすめのみ表示</button>
+            </div>
+
+            <!-- 1. Myanmar Food -->
+            <section class="menu-group" data-section="food">
+                <div class="menu-group__header">
+                    <span class="menu-group__en">Myanmar Food</span>
+                    <h2 class="menu-group__jp">ミャンマー飯</h2>
+                </div>
+
+                <div class="menu-group__grid">
+                    <article class="dish-item" data-myanmar="ဒံပေါက်ကြက်သား" data-rec="true" data-title="ビリヤニ鶏もも肉" data-desc="骨付き鶏もも肉を贅沢に堪能！" data-price="¥1,300 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/myanmarfood01.svg" alt="ダンパウ">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <div class="dish-item__content">
+                                <p class="dish-item__myanmar">ဒံပေါက်ကြက်သား</p>
+                                <h3 class="dish-item__name">ビリヤニ鶏もも肉</h3>
+                                <p class="dish-item__sub">骨付き鶏もも肉を贅沢に堪能！</p>
+                            </div>
+                            <p class="dish-item__price">¥1,300 <span>(税込)</span></p>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဇလုံထမင်း（ကြက်/ဝက်）" data-rec="true" data-title="サロンご飯（鶏肉、豚肉）" data-desc="お酒がすすむ！ミャンマーの人気おつまみ！" data-price="¥1,300 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/myanmarfood02.svg" alt="サロンご飯" width="100" height="100">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <div class="dish-item__content">
+                                <p class="dish-item__myanmar">ဇလုံထမင်း（ကြက်/ဝက်）</p>
+                                <h3 class="dish-item__name">サロンご飯（鶏肉、豚肉）</h3>
+                                <p class="dish-item__sub">
+                                    お酒がすすむ！ミャンマーの人気おつまみ！</p>
+                            </div>
+                            <p class="dish-item__price">¥1,300 <span>(税込)</span></p>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ထမင်းနှင့်အသား（ကြက်/ဝက်）" data-rec="false" data-title="肉&飯（鶏肉、豚肉）" data-desc="ミャンマーの日常ご飯！ビルマで是非ご賞味ください！" data-price="¥1,200 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/myanmarfood03.webp" alt="肉&飯" width="100" height="100">
+                        </div>
+                        <div class="dish-item__body">
+                            <div class="dish-item__content">
+                                <p class="dish-item__myanmar">ထမင်းနှင့်အသား（ကြက်/ဝက်）</p>
+                                <h3 class="dish-item__name">肉&飯（鶏肉、豚肉）</h3>
+                                <p class="dish-item__sub">
+                                    ミャンマーの日常ご飯！ビルマで是非ご賞味ください！</p>
+                            </div>
+                            <p class="dish-item__price">¥1,200 <span>(税込)</span></p>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ကြက်ဆီထမင်း" data-rec="false" data-title="カオマンガイ" data-desc="あっさりヘルシー！ミャンマーでも人気のチキンご飯。" data-price="¥1,200 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/myanmarfood04.webp" alt="カオマンガイ" width="100" height="100">
+                        </div>
+                        <div class="dish-item__body">
+                            <div class="dish-item__content">
+                                <p class="dish-item__myanmar">ကြက်ဆီထမင်း</p>
+                                <h3 class="dish-item__name">カオマンガイ</h3>
+                                <p class="dish-item__sub">
+                                    あっさりヘルシー！ミャンマーでも人気のチキンご飯。</p>
+                            </div>
+                            <p class="dish-item__price">¥1,100 <span>(税込)</span></p>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ရှမ်းခေါက်ဆွဲ" data-rec="false" data-title="シャンカウスェ" data-desc="シャン州の名物麺料理！あっさりとした鶏スープに、ガーリックの香ばしさと旨味が広がる人気の一杯。" data-price="¥900 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/myanmarfood05.webp" alt="シャンカウスェ" width="100" height="100">
+                        </div>
+                        <div class="dish-item__body">
+                            <div class="dish-item__content">
+                                <p class="dish-item__myanmar">ရှမ်းခေါက်ဆွဲ</p>
+                                <h3 class="dish-item__name">シャンカウスェ</h3>
+                                <p class="dish-item__sub">
+                                    シャン州の名物麺料理！あっさりとした鶏スープに、ガーリックの香ばしさと旨味が広がる人気の一杯。</p>
+                            </div>
+                            <p class="dish-item__price">¥900 <span>(税込)</span></p>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="တို့ဟူးနွေး" data-rec="false" data-title="豆腐麵" data-desc="シャン州の名物麺料理！" data-price="¥1,000 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/myanmarfood06.webp" alt="豆腐麵" width="100" height="100">
+                        </div>
+                        <div class="dish-item__body">
+                            <div class="dish-item__content">
+                                <p class="dish-item__myanmar">တို့ဟူးနွေး</p>
+                                <h3 class="dish-item__name">豆腐麵</h3>
+                                <p class="dish-item__sub">
+                                    シャン州の名物麺料理！</p>
+                            </div>
+                            <p class="dish-item__price">¥1,000 <span>(税込)</span></p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Text-only Price List -->
+                <div class="menu-textlist">
+                    <h3 class="menu-textlist__title">その他のご飯・麺メニュー</h3>
+                    <ul class="menu-textlist__items">
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဒံပေါက် (ဝက်သား)</span>
+                            <div class="menu-textlist__row">
+                                <span>ビリヤニ(豚肉)</span>
+                                <span>¥1,300 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဒံပေါက် (အမဲသား)</span>
+                            <div class="menu-textlist__row">
+                                <span>ビリヤニ(牛肉)</span>
+                                <span>¥1,400 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဒံပေါက် (ဆိတ်သား)</span>
+                            <div class="menu-textlist__row">
+                                <span>ビリヤニ(ラム肉)</span>
+                                <span>¥1,400 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဒံပေါက် (ထမင်း)</span>
+                            <div class="menu-textlist__row">
+                                <span>ビリヤニ(ご飯)</span>
+                                <span>¥600 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်သားမဆလာချက်</span>
+                            <div class="menu-textlist__row">
+                                <span>マサラチキン</span>
+                                <span>¥750 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဝက်သားမဆလာချက်</span>
+                            <div class="menu-textlist__row">
+                                <span>マサラポーク</span>
+                                <span>¥750 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">အမဲသားမဆလာချက်</span>
+                            <div class="menu-textlist__row">
+                                <span>マサラビーフ</span>
+                                <span>¥800 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဆိတ်သားမဆလာချက်</span>
+                            <div class="menu-textlist__row">
+                                <span>マサラマトン</span>
+                                <span>¥800 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဇလုံထမင်း (အမဲသား)</span>
+                            <div class="menu-textlist__row">
+                                <span>サロンご飯（牛肉）</span>
+                                <span>¥1,400 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဇလုံထမင်း (ဆိတ်သား)</span>
+                            <div class="menu-textlist__row">
+                                <span>サロンご飯（ラム肉）</span>
+                                <span>¥1,400 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ထမင်းနှင့်အသား (အမဲသား)</span>
+                            <div class="menu-textlist__row">
+                                <span>肉&amp;ご飯（牛肉）</span>
+                                <span>¥1,300 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ထမင်းနှင့်အသား (ဆိတ်သား)</span>
+                            <div class="menu-textlist__row">
+                                <span>肉&amp;ご飯（ラム肉）</span>
+                                <span>¥1,300 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">လက်ဖက်ထမင်း</span>
+                            <div class="menu-textlist__row">
+                                <span>混世茶葉飯</span>
+                                <span>¥1,000 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဝက်ခေါက်ထမင်း</span>
+                            <div class="menu-textlist__row">
+                                <span>カオムグロップ</span>
+                                <span>¥1,300 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">မုန့်ဟင်းခါး</span>
+                            <div class="menu-textlist__row">
+                                <span>モンヒンガ</span>
+                                <span>¥950 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">အုန်းနို့ခေါက်ဆွဲ</span>
+                            <div class="menu-textlist__row">
+                                <span>ココナッツラーメン</span>
+                                <span>¥950 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">အမဲသားခေါက်ဆွဲ</span>
+                            <div class="menu-textlist__row">
+                                <span>牛肉麺</span>
+                                <span>¥1,100 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">နန်းကြီးသုပ်</span>
+                            <div class="menu-textlist__row">
+                                <span>ナンジカウスェ</span>
+                                <span>¥900 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြာဇံကြော်</span>
+                            <div class="menu-textlist__row">
+                                <span>焼きビーフン</span>
+                                <span>¥900 (税込)</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 2. Myanmar Specialties -->
+            <section class="menu-group" data-section="specialties">
+                <div class="menu-group__header">
+                    <span class="menu-group__en">Myanmar Specialties</span>
+                    <h2 class="menu-group__jp">ミャンマー逸品</h2>
+                </div>
+
+                <div class="menu-group__grid">
+                    <article class="dish-item" data-myanmar="ဝက်သားတုတ်ထိုး" data-rec="true" data-title="豚もつ煮" data-desc="お酒のつまみに最適！" data-price="¥1,350 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/mspecial01.webp" alt="豚もつ煮">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဝက်သားတုတ်ထိုး</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">豚もつ煮</h3>
+                                <p class="dish-item__sub">お酒のつまみに最適！</p>
+                                <p class="dish-item__price">¥1,350 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဝက်နံရိုးမီးတောက်" data-rec="true" data-title="スペアリブ酸辣湯" data-desc="骨まわりの旨みたっぷり！ご飯にも、お酒にもおすすめ！" data-price="¥1,500 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/mspecial02.webp" alt="スペアリブ酸辣湯">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဝက်နံရိုးမီးတောက်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">スペアリブ酸辣湯</h3>
+                                <p class="dish-item__sub">骨まわりの旨みたっぷり！ご飯にも、お酒にもおすすめ！</p>
+                                <p class="dish-item__price">¥1,500 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဝက်ခေါက်ကြော်" data-rec="false" data-title="皮付き豚バラ肉揚げ" data-desc="お酒がすすむ！ミャンマーの人気おつまみ！" data-price="¥1,100 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/mspecial03.webp" alt="皮付き豚バラ肉揚げ">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဝက်ခေါက်ကြော်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">皮付き豚バラ肉揚げ</h3>
+                                <p class="dish-item__sub">お酒がすすむ！ミャンマーの人気おつまみ！</p>
+                                <p class="dish-item__price">¥1,100 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="စမူဆာကြော်" data-rec="false" data-title="揚げたてサムサー" data-desc="サクッと香ばしい！おつまみに最高！" data-price="¥770 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/mspecial04.webp" alt="揚げたてサムサー">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">စမူဆာကြော်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">揚げたてサムサー</h3>
+                                <p class="dish-item__sub">サクッと香ばしい！おつまみに最高！</p>
+                                <p class="dish-item__price">¥770 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="တို့ဟူးကြော်" data-rec="false" data-title="ミャンマー 揚げ豆腐" data-desc="外はカリツ、中はふんわり！旨みたっぷり、まるでチーズ！" data-price="¥650 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/mspecial05.webp" alt="ミャンマー 揚げ豆腐">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">တို့ဟူးကြော်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">ミャンマー 揚げ豆腐</h3>
+                                <p class="dish-item__sub">外はカリツ、中はふんわり！旨みたっぷり、まるでチーズ！</p>
+                                <p class="dish-item__price">¥650 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဝက်နံရိုးကင်" data-rec="false" data-title="スペアリブ焼き" data-desc="名古屋流香ばしさ✕ミャンマー風スパイス！" data-price="¥1,250 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/mspecial06.webp" alt="スペアリブ焼き">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဝက်နံရိုးကင်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">スペアリブ焼き</h3>
+                                <p class="dish-item__sub">名古屋流香ばしさ✕ミャンマー風スパイス！</p>
+                                <p class="dish-item__price">¥1,250 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Text-only Price List -->
+                <div class="menu-textlist">
+                    <h3 class="menu-textlist__title">その他のメニュー</h3>
+                    <ul class="menu-textlist__items">
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">တုံယမ်းဟင်းရည်</span>
+                            <div class="menu-textlist__row">
+                                <span>トムヤムスープ</span>
+                                <span>¥980 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဝက်ဆလတ်</span>
+                            <div class="menu-textlist__row">
+                                <span>焼き豚</span>
+                                <span>¥1250 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ချဉ်ပေါင်ကြော်</span>
+                            <div class="menu-textlist__row">
+                                <span>ローゼルの葉の炒め</span>
+                                <span>¥750 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">အစိမ်းကြော်</span>
+                            <div class="menu-textlist__row">
+                                <span>野菜炒め</span>
+                                <span>¥750 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်ဥခေါက်ကြော်</span>
+                            <div class="menu-textlist__row">
+                                <span>ミャンマ一風卵焼き</span>
+                                <span>¥750 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကော်ပြန့်ကြော်</span>
+                            <div class="menu-textlist__row">
+                                <span>揚げ春巻き</span>
+                                <span>¥650 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">အာလူးမာလာ</span>
+                            <div class="menu-textlist__row">
+                                <span>麻辣じゃか</span>
+                                <span>¥650 (税込)</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 3. Myanmar Salad -->
+            <section class="menu-group" data-section="salad">
+                <div class="menu-group__header">
+                    <span class="menu-group__en">Myanmar Salad</span>
+                    <h2 class="menu-group__jp">ミャンマーサラダ</h2>
+                </div>
+
+                <div class="menu-group__grid">
+                    <article class="dish-item" data-myanmar="လက်ဖက်သုပ်" data-rec="true" data-title="茶葉サラダ（ラペットゥ）" data-desc="クセになる本場ミャンマーの代表サラダ！" data-price="¥880 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/msalad01.webp" alt="スペアリブ焼き">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">လက်ဖက်သုပ်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">茶葉サラダ（ラペットゥ）</h3>
+                                <p class="dish-item__sub">クセになる本場ミャンマーの代表サラダ！</p>
+                                <p class="dish-item__price">¥880 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="သင်္ဘောသီးထောင်း" data-rec="true" data-title="パパイヤサラダ" data-desc="青パパイヤのシャキシャキ食感がクセになる！" data-price="¥950 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/msalad02.webp" alt="スペアリブ焼き">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">သင်္ဘောသီးထောင်း</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">パパイヤサラダ</h3>
+                                <p class="dish-item__sub">青パパイヤのシャキシャキ食感がクセになる！</p>
+                                <p class="dish-item__price">¥950 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ငါးနီတူသုပ်" data-rec="false" data-title="アンチョビサラダ" data-desc="さっぱりなのにコク深い！人気の魚サラダ！" data-price="¥850 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/msalad03.webp" alt="スペアリブ焼き">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ငါးနီတူသုပ်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">アンチョビサラダ</h3>
+                                <p class="dish-item__sub">さっぱりなのにコク深い！人気の魚サラダ！</p>
+                                <p class="dish-item__price">¥850 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဆိတ်လက်ဖက်သုပ်" data-rec="false" data-title="ラム茶葉サラダ" data-desc="ラム肉と茶葉が相性抜群の一品！" data-price="¥1,000 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/msalad04.webp" alt="スペアリブ焼き">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဆိတ်လက်ဖက်သုပ်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">ラム茶葉サラダ</h3>
+                                <p class="dish-item__sub">ラム肉と茶葉が相性抜群の一品！</p>
+                                <p class="dish-item__price">¥1,000 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="စမူဆာသုပ်" data-rec="false" data-title="サムサーサラダ" data-desc="香ばしいサモサを豪快にまぜて食べる一品！" data-price="¥850 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/msalad05.webp" alt="スペアリブ焼き">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">စမူဆာသုပ်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">サムサーサラダ</h3>
+                                <p class="dish-item__sub">香ばしいサモサを豪快にまぜて食べる一品！</p>
+                                <p class="dish-item__price">¥850 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဝက်နားရွက်သုပ်" data-rec="false" data-title="ミミガーサラダ" data-desc="コリコリ食感！ピリ辛でお酒がすすむ！" data-price="¥850 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/msalad06.webp" alt="スペアリブ焼き">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဝက်နားရွက်သုပ်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">ミミガーサラダ</h3>
+                                <p class="dish-item__sub">コリコリ食感！ピリ辛でお酒がすすむ！</p>
+                                <p class="dish-item__price">¥850 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဆိတ်သားခြောက်သုပ်" data-rec="false" data-title="ドライラムサラダ" data-desc="お酒がすすむ！ミャンマーの人気おつまみ！" data-price="¥1000 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/msalad07.webp" alt="スペアリブ焼き">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဆိတ်သားခြောက်သုပ်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">ドライラムサラダ</h3>
+                                <p class="dish-item__sub">お酒がすすむ！ミャンマーの人気おつまみ！</p>
+                                <p class="dish-item__price">¥1000 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="အမဲအူကြမ်းသုပ်" data-rec="false" data-title="牛ガツサラダ" data-desc="香ばしい牛ガツを特製スパイスで豪快に和えた一品！" data-price="¥1000 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/msalad08.webp" alt="スペアリブ焼き">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">အမဲအူကြမ်းသုပ်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">牛ガツサラダ</h3>
+                                <p class="dish-item__sub">香ばしい牛ガツを特製スパイスで豪快に和えた一品！</p>
+                                <p class="dish-item__price">¥1000 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 4. Kachin Food & Dessert -->
+            <section class="menu-group" data-section="kachin">
+                <div class="menu-group__header">
+                    <span class="menu-group__en">Kachin Food &amp; Dessert</span>
+                    <h2 class="menu-group__jp">カチン料理＆デザート</h2>
+                </div>
+
+                <div class="menu-group__grid">
+                    <article class="dish-item" data-myanmar="ကချင်စကောထမင်း" data-rec="true" data-title="カチンご飯セット" data-desc="カチン族の伝統的なご飯セット。様々な料理が入っていて大満足な一品！" data-price="¥1,800 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/kachin01.webp" alt="スペアリブ焼き">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ကချင်စကောထမင်း</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">カチンご飯セット</h3>
+                                <p class="dish-item__sub">カチン族の伝統的なご飯セット。様々な料理が入っていて大満足な一品！</p>
+                                <p class="dish-item__price">¥1,800 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ငါးကင် (ရုံးပတီသီး ပါသည်)" data-rec="false" data-title="ビルマ限定丸ごと焼き魚" data-desc="カチン族の絶妙な味付けが決め手。このままでもよし、酒の肴にもよし。" data-price="¥1,800 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/kachin02.webp" alt="スペアリブ焼き">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ငါးကင် (ရုံးပတီသီး ပါသည်)</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">ビルマ限定丸ごと焼き魚</h3>
+                                <p class="dish-item__sub">カチン族の絶妙な味付けが決め手。
+                                    このままでもよし、酒の肴にもよし。</p>
+                                <p class="dish-item__price">¥1,800 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="အမဲကချင်ချက်နှင့်ထမင်း" data-rec="false" data-title="カチン肉& ご飯（牛肉）" data-desc="新鮮なハーブとスパイスでじっくり煮込んだカチン族伝統の牛肉料理と、ふっくらご飯の満足セット！" data-price="¥1,200 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/kachin03.webp" alt="スペアリブ焼き">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">အမဲကချင်ချက်နှင့်ထမင်း</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">カチン肉& ご飯（牛肉）</h3>
+                                <p class="dish-item__sub">新鮮なハーブとスパイスでじっくり煮込んだカチン族伝統の牛肉料理と、ふっくらご飯の満足セット！</p>
+                                <p class="dish-item__price">¥1,200 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဆာဖြယ်" data-rec="false" data-title="サピェー(焼き魚OR揚げ豚バラ )" data-desc="カチン族の伝統的な食べ物！みんなで食べるのが一番美味い'" data-price="¥3,000 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/kachin04.webp" alt="スペアリブ焼き">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဆာဖြယ်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">サピェー(焼き魚OR揚げ豚バラ )</h3>
+                                <p class="dish-item__sub">カチン族の伝統的な食べ物！みんなで食べるのが一番美味い'</p>
+                                <p class="dish-item__price">¥3,000 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="အာလူးဆနွင်းမကင်း" data-rec="false" data-title="セモリナケーキ（じゃがいも）" data-desc="ミャンマーの伝統スイーツ。しっとり甘い、ココナッツ香るケーキ" data-price="¥950 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/kachin05.webp" alt="スペアリブ焼き">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">အာလူးဆနွင်းမကင်း</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">セモリナケーキ（じゃがいも）</h3>
+                                <p class="dish-item__sub">ミャンマーの伝統スイーツ。しっとり甘い、ココナッツ香るケーキ</p>
+                                <p class="dish-item__price">¥950 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ငှက်ပျောဆနွင်းမကင်း" data-rec="false" data-title="セモリナケーキ（バナナ）" data-desc="ミャンマーの伝統スイーツ。しっとり甘い、ココナッツ香るケーキ" data-price="¥950 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/kachin06.svg" alt="スペアリブ焼き">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ငှက်ပျောဆနွင်းမကင်း</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">セモリナケーキ（バナナ）</h3>
+                                <p class="dish-item__sub">ミャンマーの伝統スイーツ。しっとり甘い、ココナッツ香るケーキ</p>
+                                <p class="dish-item__price">¥950 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="menu-textlist">
+                    <h3 class="menu-textlist__title">デザート・ビルマ茶</h3>
+                    <ul class="menu-textlist__items">
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကချင်စကောထမင်း(ကြက် / ဝက် / အမဲ)</span>
+                            <div class="menu-textlist__row">
+                                <span>カチンご飯セット（鶏肉 OR 豚肉 OR 牛肉）</span>
+                                <span>¥1,800 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကချင်ချက်နှင့်ထမင်း (ကြက် / ဝက်)</span>
+                            <div class="menu-textlist__row">
+                                <span>カチン肉＆ご飯
+                                    （鶏肉
+                                    OR 豚肉）</span>
+                                <span>¥1,200 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်ကချင်ချက်</span>
+                            <div class="menu-textlist__row">
+                                <span>カチン鶏肉</span>
+                                <span>¥750 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဝက်ကချင်ချက်</span>
+                            <div class="menu-textlist__row">
+                                <span>カチン豚肉</span>
+                                <span>¥800 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">အမဲကချင်ချက်</span>
+                            <div class="menu-textlist__row">
+                                <span>カチン牛肉</span>
+                                <span>¥850 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ချိစ်ကိတ်</span>
+                            <div class="menu-textlist__row">
+                                <span>レアチーズケーキ</span>
+                                <span>¥550 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဖာလူဒါ</span>
+                            <div class="menu-textlist__row">
+                                <span>ファルダー</span>
+                                <span>¥850 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကွတ်ကီးနှင့် ခရင်မ် ရေခဲမုန့်</span>
+                            <div class="menu-textlist__row">
+                                <span>クッキー＆クリーム</span>
+                                <span>¥550 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">သရက်သီးရေခဲမုန့်</span>
+                            <div class="menu-textlist__row">
+                                <span>マンゴーシャーベット</span>
+                                <span>¥550 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဗနီလာ ရေခဲမုန့်</span>
+                            <div class="menu-textlist__row">
+                                <span>バニラアイス</span>
+                                <span>¥550 (税込)</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 5. Izakaya Recommended Menu -->
+            <section class="menu-group" data-section="izakaya">
+                <div class="menu-group__header">
+                    <span class="menu-group__en">Izakaya Recommended</span>
+                    <h2 class="menu-group__jp">居酒屋おすすめメニュー</h2>
+                </div>
+
+                <div class="menu-group__grid">
+                    <article class="dish-item" data-myanmar="ကြက်သားကင်စုံတွဲ (၆ ချောင်း)" data-rec="true" data-title="焼き鳥 おまかせ盛り (6本)" data-desc="今日のおすすめの焼き鳥と旬の野菜の盛り合わせ！※少しお時間がかかります。" data-price="¥980 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/izakaya01.webp" alt="焼き鳥 おまかせ盛り (6本)">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ကြက်သားကင်စုံတွဲ (၆ ချောင်း)</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">焼き鳥 おまかせ盛り (6本)</h3>
+                                <p class="dish-item__sub">今日のおすすめの焼き鳥と旬の野菜の盛り合わせ！※少しお時間がかかります。</p>
+                                <p class="dish-item__price">¥980 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဆီဇာဆလတ်" data-rec="true" data-title="シーザーサラダ" data-desc="温玉とベーコンの濃厚シーザーサラダ。" data-price="¥750 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/izakaya02.webp" alt="シーザーサラダ">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဆီဇာဆလတ်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">シーザーサラダ</h3>
+                                <p class="dish-item__sub">温玉とベーコンの濃厚シーザーサラダ。</p>
+                                <p class="dish-item__price">¥750 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဟင်းနုနွယ်နှင့် ဘေကွန်ကြက်ဥကြော်ဆလတ်" data-rec="false" data-title="ほうれん草サラダ" data-desc="旨み引き立つ！目玉＆ベーコンほうれん草サラダ。" data-price="¥750 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/izakaya03.webp" alt="ほうれん草サラダ">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဟင်းနုနွယ်နှင့် ဘေကွန်ကြက်ဥကြော်ဆလတ်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">ほうれん草サラダ</h3>
+                                <p class="dish-item__sub">旨み引き立つ！目玉＆ベーコンほうれん草サラダ。</p>
+                                <p class="dish-item__price">¥750 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဘီရူးမားအထူး ကြက်သားကြော်" data-rec="true" data-title="ビルマ特製 鶏の唐揚げ" data-desc="秘伝の漬け込みダレを使用したこだわりの逸品。" data-price="¥680 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/izakaya04.webp" alt="ビルマ特製 鶏の唐揚げ">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဘီရူးမားအထူး ကြက်သားကြော်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">ビルマ特製 鶏の唐揚げ</h3>
+                                <p class="dish-item__sub">秘伝の漬け込みダレを使用したこだわりの逸品。</p>
+                                <p class="dish-item__price">¥680 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ကြက်အရေခွံ ဖက်ထုပ်ကြော်" data-rec="true" data-title="鶏皮餃子" data-desc="旨みがギュッと詰まった一口サイズの餃子。" data-price="¥680 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/izakaya05.webp" alt="鶏皮餃子">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ကြက်အရေခွံ ဖက်ထုပ်ကြော်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">鶏皮餃子</h3>
+                                <p class="dish-item__sub">旨みがギュッと詰まった一口サイズの餃子。</p>
+                                <p class="dish-item__price">¥680 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဂျပန်စတိုင် ကြက်ဥလိပ်ကြော်" data-rec="true" data-title="だし巻き卵" data-desc="たっぷりの出汁を使用したふんわりだし巻き！" data-price="¥680 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/izakaya06.webp" alt="だし巻き卵">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဂျပန်စတိုင် ကြက်ဥလိပ်ကြော်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">だし巻き卵</h3>
+                                <p class="dish-item__sub">たっぷりの出汁を使用したふんわりだし巻き！</p>
+                                <p class="dish-item__price">¥680 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="အကြော်စုံပွဲ" data-rec="false" data-title="ミックスフライ" data-desc="みんな大好き揚げたて、サクサクの贅沢盛り。" data-price="¥780 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/izakaya07.webp" alt="ミックスフライ">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">အကြော်စုံပွဲ</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">ミックスフライ</h3>
+                                <p class="dish-item__sub">みんな大好き揚げたて、サクサクの贅沢盛り。</p>
+                                <p class="dish-item__price">¥780 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Text-only Price List (串焼きメニュー) -->
+                <div class="menu-textlist">
+                    <h3 class="menu-textlist__title">串焼きメニュー（※一品2本・塩焼き／麻辣焼き・野菜串は醤油焼き）</h3>
+                    <ul class="menu-textlist__items">
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">အမဲသားကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>牛ハラミ</span>
+                                <span>¥550 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဝက်လျှာကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>豚タン</span>
+                                <span>¥550 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်တောင်ပံကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>手羽先</span>
+                                <span>¥440 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်ပေါင်သားကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>鶏もも</span>
+                                <span>¥380 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်သားနှင့် ကြက်သွန်မြိတ်ကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>鶏ネギマ</span>
+                                <span>¥380 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်အမြစ်ကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>砂肝</span>
+                                <span>¥380 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်နှလုံးကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>こころ</span>
+                                <span>¥380 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်ဆီဘူးကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>ぼんじり</span>
+                                <span>¥380 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်အရေခွံကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>かわ</span>
+                                <span>¥380 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်အသည်းကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>レバー</span>
+                                <span>¥380 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဝက်သားတုတ်ထိုးကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>豚串</span>
+                                <span>¥380 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဝက်သားနှင့် ကြက်သွန်မြိတ်ကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>豚ネギマ</span>
+                                <span>¥380 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ပုစွန်ကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>海老</span>
+                                <span>¥490 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဝက်အူချောင်းအနီကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>赤ウィンナー</span>
+                                <span>¥330 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ငုံးဥကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>うずら</span>
+                                <span>¥330 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်သွန်ဖြူကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>にんにく</span>
+                                <span>¥330 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်သွန်နီကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>玉ねぎ</span>
+                                <span>¥330 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ရုံးပတီသီးကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>オクラ</span>
+                                <span>¥330 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">မျောက်ဥကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>山芋</span>
+                                <span>¥330 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">မှိုကင်</span>
+                            <div class="menu-textlist__row">
+                                <span>椎茸</span>
+                                <span>¥330 (税込)</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 6. Nagoya Specialty -->
+            <section class="menu-group" data-section="nagoya">
+                <div class="menu-group__header">
+                    <span class="menu-group__en">Nagoya Specialty</span>
+                    <h2 class="menu-group__jp">名古屋名物</h2>
+                </div>
+
+                <div class="menu-group__grid">
+                    <article class="dish-item" data-myanmar="နာဂိုယာစတိုင် ကြက်တောင်ပံကြော် (၅ ခု)" data-rec="true" data-title="手羽先唐揚げ (5本)" data-desc="名古屋名物！パリッとした皮とジューシーな肉のバランスが絶妙な一品。" data-price="¥770 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/nagoya01.webp" alt="手羽先唐揚げ (5本)">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">နာဂိုယာစတိုင် ကြက်တောင်ပံကြော် (၅ ခု)</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">手羽先唐揚げ (5本)</h3>
+                                <p class="dish-item__sub">名古屋名物！パリッとした皮とジューシーな肉のバランスが絶妙な一品。</p>
+                                <p class="dish-item__price">¥770 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဝက်သားချောင်းကြော် မီဆိုဆော့စ် (၂ ချောင်း)" data-rec="true" data-title="味噌串カツ (2本)" data-desc="サクサク×コク旨味噌！名古屋の味、1本で堪能！" data-price="¥550 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/nagoya02.webp" alt="味噌串カツ (2本)">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဝက်သားချောင်းကြော် မီဆိုဆော့စ် (၂ ချောင်း)</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">味噌串カツ (2本)</h3>
+                                <p class="dish-item__sub">サクサク×コク旨味噌！名古屋の味、1本で堪能！</p>
+                                <p class="dish-item__price">¥550 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ပုစွန်တုပ်ကြီးကြော် (၂ ကောင်)" data-rec="true" data-title="大海老フライ (2本)" data-desc="食べ応え抜群！熱々サクサク海老の王様フライ！" data-price="¥660 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/nagoya03.webp" alt="大海老フライ (2本)">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ပုစွန်တုပ်ကြီးကြော် (၂ ကောင်)</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">大海老フライ (2本)</h3>
+                                <p class="dish-item__sub">食べ応え抜群！熱々サクサク海老の王様フライ！</p>
+                                <p class="dish-item__price">¥660 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="မီဆို အမဲအကြောနှပ်" data-rec="false" data-title="味噌どて煮" data-desc="トロトロ牛すじに味噌の旨みがしみ込む！" data-price="¥880 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/nagoya04.webp" alt="味噌どて煮">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">မီဆို အမဲအကြောနှပ်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">味噌どて煮</h3>
+                                <p class="dish-item__sub">トロトロ牛すじに味噌の旨みがしみ込む！</p>
+                                <p class="dish-item__price">¥880 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ဒယ်ပြားပူ နာပိုလီတန် ခေါက်ဆွဲ" data-rec="false" data-title="鉄板ナポリタン" data-desc="とろけるチーズ×鉄板！名古屋流ナポリタンで元気チャージ。" data-price="¥950 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/nagoya05.webp" alt="鉄板ナポリタン">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ဒယ်ပြားပူ နာပိုလီတန် ခေါက်ဆွဲ</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">鉄板ナポリタン</h3>
+                                <p class="dish-item__sub">とろけるチーズ×鉄板！名古屋流ナポリタンで元気チャージ。</p>
+                                <p class="dish-item__price">¥950 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="ထိုင်ဝမ် အစပ်ခေါက်ဆွဲ" data-rec="false" data-title="台湾ラーメン" data-desc="辛さがクセになる！名古屋のご当地ラーメン！" data-price="¥980 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/nagoya06.webp" alt="台湾ラーメン">
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">ထိုင်ဝမ် အစပ်ခေါက်ဆွဲ</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">台湾ラーメン</h3>
+                                <p class="dish-item__sub">辛さがクセになる！名古屋のご当地ラーメン！</p>
+                                <p class="dish-item__price">¥980 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="dish-item" data-myanmar="မီဆို အူဒုံခေါက်ဆွဲပြုတ်" data-rec="true" data-title="味噌煮込みうどん" data-desc="八丁味噌を豪快に使った、濃厚で贅沢な一品！" data-price="¥990 (税込)">
+                        <div class="dish-item__pic">
+                            <img src="./images/nagoya07.webp" alt="味噌煮込みうどん">
+                            <span class="dish-item__badge">おす<br>すめ</span>
+                        </div>
+                        <div class="dish-item__body">
+                            <p class="dish-item__myanmar">မီဆို အူဒုံခေါက်ဆွဲပြုတ်</p>
+                            <div class="dish-item__row">
+                                <h3 class="dish-item__name">味噌煮込みうどん</h3>
+                                <p class="dish-item__sub">八丁味噌を豪快に使った、濃厚で贅沢な一品！</p>
+                                <p class="dish-item__price">¥990 <span>(税込)</span></p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Text-only Price List (ご飯・一品メニュー) -->
+                <div class="menu-textlist">
+                    <h3 class="menu-textlist__title">その他のご飯・一品メニュー（※チャーハンはスープ付）</h3>
+                    <ul class="menu-textlist__items">
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ဝက်အူချောင်းစုံကြော်</span>
+                            <div class="menu-textlist__row">
+                                <span>ソーセージ盛り</span>
+                                <span>¥1,080 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ပုစွန်မရိုးနိစ်ကြော်</span>
+                            <div class="menu-textlist__row">
+                                <span>海老マヨ</span>
+                                <span>¥880 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ငါးကင် (Hokke)</span>
+                            <div class="menu-textlist__row">
+                                <span>ホッケ</span>
+                                <span>¥900 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ကြက်ဥထမင်းကြော်</span>
+                            <div class="menu-textlist__row">
+                                <span>卵チャーハン</span>
+                                <span>¥850 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ပုစွန်ထမင်းကြော်</span>
+                            <div class="menu-textlist__row">
+                                <span>海老チャーハン</span>
+                                <span>¥990 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ပုစွန်တုန်ယမ်းထမင်းကြော်</span>
+                            <div class="menu-textlist__row">
+                                <span>トムヤムチャーハン</span>
+                                <span>¥990 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ထမင်းဖြူ (သေး)</span>
+                            <div class="menu-textlist__row">
+                                <span>ライス (小)</span>
+                                <span>¥200 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ထမင်းဖြူ (လတ်)</span>
+                            <div class="menu-textlist__row">
+                                <span>ライス (中)</span>
+                                <span>¥300 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ထမင်းဖြူ (ကြီး)</span>
+                            <div class="menu-textlist__row">
+                                <span>ライス (大)</span>
+                                <span>¥400 (税込)</span>
+                            </div>
+                        </li>
+                        <li class="menu-textlist__item">
+                            <span class="menu-textlist__myanmar">ပုစွန်ကြော် ထမင်းဆုပ် (၂ ခု)</span>
+                            <div class="menu-textlist__row">
+                                <span>天むす (2個)</span>
+                                <span>¥580 (税込)</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer__inner">
+            <nav class="footer__nav nav">
+                <ul class="nav__list">
+                    <li><a href="./index.html">HOME</a></li>
+                    <li><a href="./index.html#menu">MENU</a></li>
+                    <li><a href="./index.html#news">NEWS</a></li>
+                    <li><a href="./index.html#information">INFORMATION</a></li>
+                </ul>
+            </nav>
+            <div class="footer__sns">
+                <a href="https://www.instagram.com/BIRUMA2024NAGOYA/" target="_blank" rel="noopener noreferrer" class="footer__sns-link">
+                    <img src="./images/instagram-logo.svg" alt="Instagram" width="30" height="30">
+                    <span>Instagram</span>
+                </a>
+
+                <a href="https://www.facebook.com/people/ビルマ居酒屋/61567853885250/" class="footer__sns-link" target="_blank" rel="noopener noreferrer">
+                    <img src="./images/Facebook_Logo.png" alt="logo" width="30" height="30">
+                    <span>FACEBOOK</span>
+                </a>
+            </div>
+            <div class="footer__logo">
+                <a href="./index.html"><img src="./images/logo.svg" alt="logo" width="300" height="100"></a>
+            </div>
+
+            <p class="footer__copyright">
+                <small>©biruma izakaya. All Rights Reserved.</small>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Dish Detail Modal -->
+    <div class="dish-modal" id="dishModal">
+        <div class="dish-modal__dialog">
+            <div class="dish-modal__pic">
+                <img id="modalImg" src="" alt="">
+            </div>
+            <div class="dish-modal__body">
+                <h3 class="dish-modal__title" id="modalTitle"></h3>
+                <p class="dish-modal__desc" id="modalDesc"></p>
+                <div class="dish-modal__footer">
+                    <span class="dish-modal__price" id="modalPrice"></span>
+                    <button class="dish-modal__close" id="closeModal">閉じる</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
