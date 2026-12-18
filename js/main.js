@@ -132,6 +132,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const menuGroups = document.querySelectorAll(".menu-group");
     const recToggle = document.getElementById("recToggle");
     const dishItems = document.querySelectorAll(".dish-item");
+    const textLists = document.querySelectorAll(".menu-textlist");
 
     if (tabButtons.length > 0 && menuGroups.length > 0) {
         let activeCategory = "all";
@@ -148,6 +149,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 const isRec = item.dataset.rec === "true";
                 const showItem = !onlyRecommended || isRec;
                 item.classList.toggle("is-hidden", !showItem);
+            });
+
+            textLists.forEach((list) => {
+                list.classList.toggle("is-hidden", onlyRecommended);
             });
         };
 

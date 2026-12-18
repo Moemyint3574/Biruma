@@ -83,28 +83,80 @@ button {
   left: 0;
   z-index: 100;
   width: 100%;
-  padding: 1.5625rem 0;
-  background: rgb(255, 255, 255);
+  padding: 0.75rem 0;
+  background-color: rgba(255, 255, 255, 0.95);
+}
+@media (min-width: 768px) {
+  .header {
+    padding: 1.5625rem 0;
+  }
 }
 .header__inner {
   max-width: 1400px;
-  width: 90%;
+  width: 92%;
   margin-left: auto;
   margin-right: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
+@media (min-width: 768px) {
+  .header__inner {
+    width: 90%;
+  }
+}
 .header__logo {
-  width: 100%;
+  position: relative;
+  z-index: 102;
+  width: 4.6875rem;
   flex-shrink: 0;
   margin: 0;
   padding: 0;
+}
+@media (min-width: 768px) {
+  .header__logo {
+    width: 6.25rem;
+  }
 }
 .header__logo img {
   display: block;
   width: 100%;
   height: auto;
+}
+.header__hamburger {
+  position: relative;
+  z-index: 102;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.375rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background-color: #f5f0e8;
+  cursor: pointer;
+}
+@media (min-width: 768px) {
+  .header__hamburger {
+    display: none;
+  }
+}
+.header__hamburger span {
+  display: block;
+  width: 1.1875rem;
+  height: 1.5px;
+  background-color: #2b1b12;
+  transition: transform 0.4s ease, opacity 0.3s ease;
+}
+.header__hamburger.is-open span:nth-child(1) {
+  transform: translateY(7.5px) rotate(45deg);
+}
+.header__hamburger.is-open span:nth-child(2) {
+  opacity: 0;
+}
+.header__hamburger.is-open span:nth-child(3) {
+  transform: translateY(-7.5px) rotate(-45deg);
 }
 
 .gnav__list {
@@ -140,38 +192,9 @@ button {
   width: 100%;
 }
 
-@media (max-width: 767px) {
-  .header {
-    padding: 0.9375rem 0;
-  }
-  .header__inner {
-    width: 94%;
-  }
-  .header__logo {
-    width: 4.0625rem;
-  }
-  .gnav__list {
-    gap: 0.75rem;
-  }
-  .gnav__list li a {
-    font-size: 0.625rem;
-    letter-spacing: 0;
-  }
-}
 /* =====================================
    Hamburger Menu
 ===================================== */
-.header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 100;
-}
-.header__hamburger {
-  display: none;
-}
-
 .gnav__sns {
   display: none;
 }
@@ -184,52 +207,6 @@ button {
 
 /* Smartphone */
 @media (max-width: 767px) {
-  .header {
-    padding: 0.75rem 0;
-    background-color: #fff;
-  }
-  .header__inner {
-    width: 92%;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .header__logo {
-    position: relative;
-    z-index: 102;
-    width: 4.6875rem;
-  }
-  .header__hamburger {
-    position: relative;
-    z-index: 102;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 0.375rem;
-    width: 2.75rem;
-    height: 2.75rem;
-    border-radius: 50%;
-    background-color: #f5f0e8;
-    cursor: pointer;
-  }
-  .header__hamburger span {
-    display: block;
-    width: 1.1875rem;
-    height: 1.5px;
-    background-color: #2b1b12;
-    transition: transform 0.4s ease, opacity 0.3s ease;
-  }
-  .header__hamburger.is-open span:nth-child(1) {
-    transform: translateY(7.5px) rotate(45deg);
-  }
-  .header__hamburger.is-open span:nth-child(2) {
-    opacity: 0;
-  }
-  .header__hamburger.is-open span:nth-child(3) {
-    transform: translateY(-7.5px) rotate(-45deg);
-  }
   /* Navigation */
   .gnav {
     position: fixed;
@@ -681,7 +658,7 @@ button {
 }
 .introduction__intro {
   display: grid;
-  align-items: top;
+  align-items: start;
   gap: 3.125rem;
 }
 @media (min-width: 768px) {
@@ -885,9 +862,6 @@ button {
   z-index: 5;
 }
 
-.post {
-  height: 21.875rem;
-}
 .post__description {
   left: 1.75rem;
   bottom: 1.375rem;
@@ -1150,6 +1124,7 @@ button {
 }
 
 .information {
+  position: relative;
   margin-bottom: 5rem;
 }
 @media (min-width: 768px) {
@@ -1158,14 +1133,35 @@ button {
   }
 }
 .information {
-  padding: 5rem 0 6.25rem;
+  padding: 7.5rem 0 7.5rem;
   color: #2b1b12;
+}
+.information::before, .information::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 3.75rem;
+  background-image: url("../images/decor01.svg");
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  opacity: 0.8;
+  pointer-events: none;
+  z-index: 0;
+}
+.information::before {
+  top: 1rem;
+}
+.information::after {
+  bottom: 1rem;
 }
 .information__inner {
   max-width: 1200px;
   width: 90%;
   margin-left: auto;
   margin-right: auto;
+  position: relative;
+  z-index: 1;
 }
 .information__heading {
   position: relative;
@@ -1328,6 +1324,28 @@ button {
   .menu-page {
     padding-top: 9.375rem;
     padding-bottom: 7.5rem;
+  }
+}
+.menu-page {
+  background-color: #f5f0e8;
+  isolation: isolate;
+}
+.menu-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url("../images/decor02.svg");
+  background-repeat: no-repeat;
+  background-position: left 1.25rem center;
+  background-size: 8.75rem auto;
+  opacity: 0.5;
+}
+@media (min-width: 768px) {
+  .menu-page::before {
+    background-position: left 2.5rem center;
+    background-size: 13.75rem auto;
   }
 }
 .menu-page__inner {
@@ -1602,6 +1620,9 @@ button {
   background-color: #ffffff;
   border: 1px solid rgba(194, 166, 117, 0.6);
   border-radius: 0.625rem;
+}
+.menu-textlist.is-hidden {
+  display: none;
 }
 @media (min-width: 768px) {
   .menu-textlist {
