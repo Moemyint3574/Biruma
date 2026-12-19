@@ -2645,6 +2645,10 @@ button {
 // Global Navigation
 // =====================================
 
+// =====================================
+// Global Navigation
+// =====================================
+
 .gnav {
     position: fixed;
     inset: 0;
@@ -2755,7 +2759,13 @@ button {
                     color: $color-base;
                     transition: background-color 0.25s ease;
 
-                    &:hover {
+                    &::after {
+                        display: none;
+                    }
+
+                    &:hover,
+                    &:active,
+                    &:focus-visible {
                         background-color: #333333;
                         color: $color-base;
                     }
@@ -2776,6 +2786,35 @@ button {
             font-size: rem(23);
             font-weight: 600;
             letter-spacing: ls(150);
+            transition: color 0.25s ease;
+
+            // Hamburger menu hover အောက်မျဉ်း
+            &::after {
+                content: "";
+                position: absolute;
+                left: 50%;
+                bottom: 0;
+                width: 0;
+                height: 2px;
+                background-color: $color_accent;
+                transform: translateX(-50%);
+                transition: width 0.25s ease;
+
+                @include mq(md) {
+                    display: none;
+                }
+            }
+
+            // Hamburger menu (Mobile) hover / tap color
+            &:hover,
+            &:active,
+            &:focus-visible {
+                color: $color_accent;
+
+                &::after {
+                    width: 100%;
+                }
+            }
 
             @include mq(md) {
                 padding: rem(8) 0;
@@ -2785,9 +2824,10 @@ button {
                 font-weight: 700;
                 letter-spacing: ls(40);
                 white-space: nowrap;
-                transition: color 0.25s ease;
 
-                &:hover {
+                &:hover,
+                &:active,
+                &:focus-visible {
                     color: $color-leaf;
                 }
             }
@@ -2835,7 +2875,18 @@ button {
         letter-spacing: ls(30);
     }
 
-    // SNS Links (Mobile text + Desktop green icon buttons)
+    // PHONE link hover
+    a.gnav__info-value {
+        transition: color 0.25s ease;
+
+        &:hover,
+        &:active,
+        &:focus-visible {
+            color: $color_accent;
+        }
+    }
+
+    // SNS Links
     &__sns {
         display: flex;
         justify-content: center;
@@ -2859,6 +2910,18 @@ button {
             color: $color-text;
             font-size: rem(12);
             letter-spacing: ls(100);
+            transition: color 0.25s ease, border-color 0.25s ease;
+
+            &:hover,
+            &:active,
+            &:focus-visible {
+                color: $color_accent;
+                border-bottom-color: $color_accent;
+
+                .gnav__sns-icon {
+                    color: $color_accent;
+                }
+            }
 
             @include mq(md) {
                 justify-content: center;
@@ -2871,9 +2934,16 @@ button {
                 color: $color-base;
                 transition: background-color 0.2s ease, transform 0.2s ease;
 
-                &:hover {
+                &:hover,
+                &:active,
+                &:focus-visible {
                     background-color: #384722;
+                    color: $color-base;
                     transform: translateY(-1px);
+
+                    .gnav__sns-icon {
+                        color: $color-base;
+                    }
                 }
             }
         }
@@ -2881,6 +2951,7 @@ button {
 
     &__sns-icon {
         color: $color-leaf;
+        transition: color 0.25s ease;
 
         @include mq(md) {
             color: currentColor;

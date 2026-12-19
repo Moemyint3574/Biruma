@@ -361,7 +361,10 @@ button {
     color: #ffffff;
     transition: background-color 0.25s ease;
   }
-  .gnav__list li:last-child a:hover {
+  .gnav__list li:last-child a::after {
+    display: none;
+  }
+  .gnav__list li:last-child a:hover, .gnav__list li:last-child a:active, .gnav__list li:last-child a:focus-visible {
     background-color: #333333;
     color: #ffffff;
   }
@@ -380,6 +383,29 @@ button {
   font-size: 1.4375rem;
   font-weight: 600;
   letter-spacing: 0.15em;
+  transition: color 0.25s ease;
+}
+.gnav__list a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #a34b20;
+  transform: translateX(-50%);
+  transition: width 0.25s ease;
+}
+@media (min-width: 768px) {
+  .gnav__list a::after {
+    display: none;
+  }
+}
+.gnav__list a:hover, .gnav__list a:active, .gnav__list a:focus-visible {
+  color: #a34b20;
+}
+.gnav__list a:hover::after, .gnav__list a:active::after, .gnav__list a:focus-visible::after {
+  width: 100%;
 }
 @media (min-width: 768px) {
   .gnav__list a {
@@ -390,9 +416,8 @@ button {
     font-weight: 700;
     letter-spacing: 0.04em;
     white-space: nowrap;
-    transition: color 0.25s ease;
   }
-  .gnav__list a:hover {
+  .gnav__list a:hover, .gnav__list a:active, .gnav__list a:focus-visible {
     color: #4a5d2e;
   }
 }
@@ -434,6 +459,12 @@ button {
   line-height: 1.8;
   letter-spacing: 0.03em;
 }
+.gnav a.gnav__info-value {
+  transition: color 0.25s ease;
+}
+.gnav a.gnav__info-value:hover, .gnav a.gnav__info-value:active, .gnav a.gnav__info-value:focus-visible {
+  color: #a34b20;
+}
 .gnav__sns {
   display: flex;
   justify-content: center;
@@ -458,6 +489,14 @@ button {
   color: #2b1b12;
   font-size: 0.75rem;
   letter-spacing: 0.1em;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+.gnav__sns a:hover, .gnav__sns a:active, .gnav__sns a:focus-visible {
+  color: #a34b20;
+  border-bottom-color: #a34b20;
+}
+.gnav__sns a:hover .gnav__sns-icon, .gnav__sns a:active .gnav__sns-icon, .gnav__sns a:focus-visible .gnav__sns-icon {
+  color: #a34b20;
 }
 @media (min-width: 768px) {
   .gnav__sns a {
@@ -471,13 +510,18 @@ button {
     color: #ffffff;
     transition: background-color 0.2s ease, transform 0.2s ease;
   }
-  .gnav__sns a:hover {
+  .gnav__sns a:hover, .gnav__sns a:active, .gnav__sns a:focus-visible {
     background-color: #384722;
+    color: #ffffff;
     transform: translateY(-1px);
+  }
+  .gnav__sns a:hover .gnav__sns-icon, .gnav__sns a:active .gnav__sns-icon, .gnav__sns a:focus-visible .gnav__sns-icon {
+    color: #ffffff;
   }
 }
 .gnav__sns-icon {
   color: #4a5d2e;
+  transition: color 0.25s ease;
 }
 @media (min-width: 768px) {
   .gnav__sns-icon {
