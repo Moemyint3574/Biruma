@@ -2546,13 +2546,15 @@ button {
         background-color: $color-base;
         color: #141414;
         // % အစား rem နဲ့ပေးထားလို့ အဖြူရောင် badge မဖောင်းဘဲ အချိုးညီစေမည်
-        border-radius: rem(28) rem(34) rem(30) rem(26) / rem(24) rem(30) rem(26) rem(28);
+        // border-radius: rem(28) rem(34) rem(30) rem(26) / rem(24) rem(30) rem(26) rem(28);
+        border-radius: 9999px;
         box-shadow: 0 6px 20px rgba(43, 27, 18, 0.08);
         transition: transform 0.25s ease;
 
         @include mq(md) {
             padding: rem(10) rem(24);
-            border-radius: rem(34) rem(42) rem(36) rem(32) / rem(28) rem(36) rem(30) rem(34);
+            // border-radius: rem(34) rem(42) rem(36) rem(32) / rem(28) rem(36) rem(30) rem(34);
+            // border-radius: 9999px;
         }
 
         @include mq(lg) {

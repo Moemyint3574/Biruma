@@ -165,14 +165,13 @@ button {
   padding: 0.5rem 1.125rem;
   background-color: #ffffff;
   color: #141414;
-  border-radius: 1.75rem 2.125rem 1.875rem 1.625rem/1.5rem 1.875rem 1.625rem 1.75rem;
+  border-radius: 9999px;
   box-shadow: 0 6px 20px rgba(43, 27, 18, 0.08);
   transition: transform 0.25s ease;
 }
 @media (min-width: 768px) {
   .header__logo-link {
     padding: 0.625rem 1.5rem;
-    border-radius: 2.125rem 2.625rem 2.25rem 2rem/1.75rem 2.25rem 1.875rem 2.125rem;
   }
 }
 @media (min-width: 1024px) {
